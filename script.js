@@ -1,61 +1,61 @@
 const tracks = [
   {
     title: "The Spirit of God",
-    artist: "Josh Adams",
+    artist: "Josh Adams - 2008",
     file: "audio/1-01 The Spirit Of God.mp3",
     cover: "images/hymns-cover.jpeg"
   },
   {
     title: "I Love to See the Temple",
-    artist: "Josh Adams",
+    artist: "Josh Adams - 2008",
     file: "audio/1-02 I Love To See The Temple.mp3",
     cover: "images/hymns-cover.jpeg"
   },
   {
     title: "Because I Have Been Given Much",
-    artist: "Josh Adams",
+    artist: "Josh Adams - 2008",
     file: "audio/1-03 Because I Have Been Given Much.mp3",
     cover: "images/hymns-cover.jpeg"
   },
   {
     title: "Child's Prayer",
-    artist: "Josh Adams",
+    artist: "Josh Adams - 2008",
     file: "audio/1-04 Child's Prayer.mp3",
     cover: "images/hymns-cover.jpeg"
   },
   {
     title: "Families Are Forever",
-    artist: "Josh Adams",
+    artist: "Josh Adams - 2008",
     file: "audio/1-05 Families Are Forever.mp3",
     cover: "images/hymns-cover.jpeg"
   },
   {
     title: "I Know That My Redeemer Livers",
-    artist: "Josh Adams",
+    artist: "Josh Adams - 2008",
     file: "audio/1-06 I Know That My Redeemer Lives.mp3",
     cover: "images/hymns-cover.jpeg"
   },
   {
     title: "Abide with Me",
-    artist: "Josh Adams",
+    artist: "Josh Adams - 2008",
     file: "audio/1-07 Abide With Me.mp3",
     cover: "images/hymns-cover.jpeg"
   },
   {
     title: "I Believe in Christ",
-    artist: "Josh Adams",
+    artist: "Josh Adams - 2008",
     file: "audio/1-08 I Believe In Christ.mp3",
     cover: "images/hymns-cover.jpeg"
   },
   {
     title: "Army of Hellman",
-    artist: "Josh Adams",
+    artist: "Josh Adams - 2008",
     file: "audio/1-09 Armys Of Helaman.mp3",
     cover: "images/hymns-cover.jpeg"
   },
   {
     title: "I Am a Child of God",
-    artist: "Josh Adams",
+    artist: "Josh Adams - 2008",
     file: "audio/1-10 I Am A Child Of God.mp3",
     cover: "images/hymns-cover.jpeg"
   }
