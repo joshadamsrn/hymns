@@ -30,7 +30,7 @@ const tracks = [
     cover: "images/hymns-cover.jpeg"
   },
   {
-    title: "I Know That My Redeemer Livers",
+    title: "I Know That My Redeemer Lives",
     artist: "Josh Adams - 2008",
     file: "audio/1-06 I Know That My Redeemer Lives.mp3",
     cover: "images/hymns-cover.jpeg"
